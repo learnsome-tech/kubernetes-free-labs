@@ -36,7 +36,7 @@ This repository holds the labs of the free lessons of the LearnSome.tech course 
 2. Work in the lab's `starter/` folder.
 3. From the repository root, run `./check <lab>` (for example `./check m01l01-02`), or `./check <lesson>` for all labs of a lesson, or `./check --all`. `./check --list` shows every lab and how it is checked.
 
-`./check` runs your starter the way the site's lab sandbox does: in a scratch copy that is its working directory and `HOME`, with `LANG=C.UTF-8`, `TZ=UTC`, `input.txt` on standard input, 10 seconds and 256 KiB of output per stream. Three labs here have a file checker and the other 19 are read along. On the site, one of this course's 30 labs is graded.
+`./check` runs your starter the way the site's lab sandbox does: in a scratch copy that is its working directory and `HOME`, with `LANG=C.UTF-8`, `TZ=UTC`, `input.txt` on standard input, 10 seconds and 256 KiB of output per stream. Three labs here have a file checker and the other 19 are read along. On the site, 6 of this course's 35 labs are graded.
 
 | Check | What `./check` does | Labs |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ This repository holds the labs of the free lessons of the LearnSome.tech course 
 
 This is the **free edition**: the labs of the course's free lessons, the ones anyone with a free LearnSome.tech account can watch. Each lab's starter is the code the lesson shows on screen. There are no reference solutions, no Pro lessons' labs or expected outputs, no narration and no quiz or exercise answers.
 
-The labs of the Pro lessons are on [the course page](https://learnsome.tech/courses/kubernetes-course), with a Pro membership. One of the course's 30 labs is graded; the others are not. The full labs repository is private and stays private.
+The labs of the Pro lessons are on [the course page](https://learnsome.tech/courses/kubernetes-course), with a Pro membership. 6 of the course's 35 labs are graded; the others are not. The full labs repository is private and stays private.
 
 ## Modules and lessons
 
